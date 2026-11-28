@@ -1,4 +1,4 @@
-
+// Made it so that the reflection class shows all the questions before showing a duplicate question
 
 using System;
 
