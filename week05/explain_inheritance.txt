@@ -1,0 +1,32 @@
+explain the meaning of Inheritance.
+Inheritance is the idea of a class recieving properties, variables, methods from another class.
+
+Highlight a benefit of Inheritance.
+The benefit of inheritance is that code that multiple classes would need only needs to be written one time in a general class. This means that if there is an error with that code we only need to change one class to fix the problem instead of multiple classes.
+
+Provide an application of Inheritance.
+An application is a class of the name of Student. Two classes inherit this student class named HighschoolStudent and CollegeStudent. HighschoolStudent and CollegeStudent would function differently because of the different curriculum but would share what they have in common with the Student class.
+
+
+Use a code example of Inheritance from the program you wrote. (You should copy and paste a few lines of code that demonstrate the use of the principle.)
+
+Some code I wrote that uses Inheritance is:
+
+public class ListingActivity : Activity
+{
+    private int _count;
+    private List<string> _prompts;
+
+    public ListingActivity(string name, string description)
+    {
+        _name = name;
+        _description = description;
+        _prompts = new List<string>()
+        {
+            "Who do you appreciate?",
+            "What personal strengths do you have?",
+            "What are things you are grateful for?"
+        };
+    }
+
+In this code the Listing Activity is inheriting the Activity class. With this I can have protected variables that can be altered only within Activity and classes that inherit the Activity class.
