@@ -1,0 +1,4 @@
+0
+SimpleGoal/brushing teeth/brush teeth morning and night/40/False
+EternalGoal/go to temple monthly/do ordinance in temple monthly/200
+ChecklistGoal/eat rest of cake/finish the cake slices/10/0/8/500
