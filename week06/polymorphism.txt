@@ -1,0 +1,33 @@
+Explain the meaning of Polymorphism.
+Polymorphism is the process of changing how a behavior acts by overriding it with a new one. This can be done by using what we learned last week with inheritance.
+
+
+Highlight a benefit of Polymorphism.
+One benefit is that with an abstract method we don't need to create a default method. This can be helpful if there is not a good default method to define.
+Another benefit is that with polymorphism you can add new classes without having to edit your existing code. The default code can stay how it is because it will be overridden with a new class when the situation arises. This also means that code will be cleaner and easier to read.
+
+
+Provide an application of Polymorphism.
+An application of polymorphism is with math and shapes. We can have a default shapes class with a default method that gets overridden depending on if the shape is a hexagon, square, triangle, ect.. This allows us to calculate things like area or other parameters easily by overriding what class is being used.
+
+
+Use a code example of Polymorphism from the program you wrote. (You should copy and paste a few lines of code that demonstrate the use of the principle.)
+An example of code I wrote in the program includes:
+
+public class Goal
+{
+    public virtual bool IsComplete()
+    {
+        return false;
+    }
+}
+
+public class SimpleGoal : Goal
+{
+    public override bool IsComplete()
+    {
+        return _isComplete;
+    }
+}
+
+Here the base method return false to a bool. But the simple goal overrides that method to allow the bool to be true or false.
